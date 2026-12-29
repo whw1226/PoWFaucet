@@ -21,6 +21,10 @@ For a more detailed description, take a look into the [Project Wiki](https://git
 
 # Instances
 
+Check the chain ID in your wallet before choosing an instance. Sepolia (`11155111`) and Hoodi (`560048`) use the same address format, but test ETH received on one network does not appear on the other.
+
+If the matching instance is unavailable, the [Ethereum faucet list](https://github.com/Chain-Love/chain-love/blob/main/listings/specific-networks/ethereum/faucets.csv) on [Chain.Love](https://www.chain.love/) includes both `pk910-sepolia` and `pk910-hoodi`. Filter the `chain` column by `sepolia` or `hoodi` to find alternatives on the same network.
+
 <table>
   <thead>
     <tr>
